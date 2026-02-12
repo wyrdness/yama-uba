@@ -1,0 +1,342 @@
+{
+  "category": "ENTITY_SPIRIT",
+
+  "meta": {
+    "version": "1.0.0",
+    "schema_version": "1.0.0",
+    "last_updated": "2026-01-14",
+    "repository": "https://github.com/wyrdness/yama-uba",
+    "maintainers": [
+      {
+        "name": "Wyrdness Team",
+        "github": "wyrdness",
+        "role": "maintainer"
+      }
+    ],
+    "license": {
+      "data": "CC0-1.0",
+      "content": "CC-BY-4.0"
+    }
+  },
+
+  "phenomenon": {
+    "id": "yama-uba",
+    "name": "Yama-Uba",
+    "aliases": [
+      {
+        "name": "山姥",
+        "language": "Japanese (Kanji)",
+        "meaning": "mountain hag"
+      },
+      {
+        "name": "Yamanba",
+        "language": "Japanese",
+        "meaning": "mountain hag"
+      },
+      {
+        "name": "Yama-Onna",
+        "language": "Japanese",
+        "meaning": "mountain woman"
+      }
+    ],
+    "category": "ENTITY_SPIRIT",
+    "subcategory": "Yokai",
+    "tags": [
+      "yokai",
+      "spirit",
+      "japanese",
+      "mountain",
+      "hag",
+      "witch",
+      "shape-shifter",
+      "ambivalent",
+      "female",
+      "cannibal"
+    ],
+    "status": "active",
+    "description": {
+      "summary": "Japanese mountain witch or hag spirit. Depicted as old woman with disheveled white hair, ragged clothes, and sometimes a second mouth on top of her head. Lives in mountains and can be helpful or malevolent toward travelers.",
+      "full": "Yama-Uba, the 'Mountain Hag,' is an ambiguous yokai in Japanese folklore. She appears as an old woman with long, disheveled white hair and ragged clothing, dwelling deep in the mountains. In some versions, she possesses a second mouth on the crown of her head, which she feeds with her hair acting like tendrils. Yama-Uba's nature is fundamentally ambivalent - she sometimes helps lost travelers with shelter and food, while other times she devours them. She can shape-shift into a beautiful woman to lure victims. Most famously, Yama-Uba is the mother of Kintaro (Golden Boy), a folk hero known for superhuman strength. She represents the untamed, wild nature of mountains - maternal yet potentially devouring, nurturing yet dangerous. Featured prominently in Noh theater and kabuki performances, Yama-Uba embodies the dual aspects of the maternal archetype and wilderness."
+    },
+    "etymology": {
+      "origin": "Japanese: 山 (yama) 'mountain' + 姥 (uba) 'old woman/hag'",
+      "meaning": "Mountain hag, mountain crone",
+      "first_use": "Medieval period, established in folklore by Muromachi period (1336-1573)"
+    }
+  },
+
+  "classification": {
+    "taxonomy": {
+      "category": "ENTITY_SPIRIT",
+      "type": "Yokai",
+      "subtype": "Mountain spirit/witch",
+      "variant": "Japanese"
+    },
+    "related_phenomena": [
+      {
+        "id": "baba-yaga",
+        "name": "Baba Yaga",
+        "relationship": "similar",
+        "description": "Slavic forest witch with similar ambiguous nature"
+      },
+      {
+        "id": "banshee",
+        "name": "Banshee",
+        "relationship": "related",
+        "description": "Irish female spirit, different role but similar archetype"
+      }
+    ]
+  },
+
+  "characteristics": {
+    "physical": {
+      "appearance": {
+        "age": "Elderly, ancient appearance",
+        "hair": "Long, disheveled white or gray hair",
+        "clothing": "Ragged, tattered robes or kimono",
+        "build": "Varies - sometimes withered, sometimes robust",
+        "distinctive_feature": "Second mouth on crown of head (some versions)"
+      },
+      "features": [
+        {
+          "feature": "White disheveled hair",
+          "description": "Long, unkempt white hair, wild and matted",
+          "frequency": "always"
+        },
+        {
+          "feature": "Second mouth",
+          "description": "Mouth on top of head, fed by hair acting as tendrils",
+          "frequency": "common"
+        },
+        {
+          "feature": "Ragged appearance",
+          "description": "Worn, tattered clothing from mountain dwelling",
+          "frequency": "always"
+        },
+        {
+          "feature": "Ancient features",
+          "description": "Extremely old, weathered appearance",
+          "frequency": "always"
+        }
+      ],
+      "morphology": "Appears as ancient crone but possesses supernatural abilities. Can alter appearance through shape-shifting. Second mouth (when present) functions independently."
+    },
+    "abilities": [
+      {
+        "ability": "Shape-shifting",
+        "description": "Can transform into beautiful young woman to lure victims",
+        "frequency": "common",
+        "evidence_level": "folkloric"
+      },
+      {
+        "ability": "Superhuman strength",
+        "description": "Possesses great physical power despite aged appearance",
+        "frequency": "common",
+        "evidence_level": "folkloric"
+      },
+      {
+        "ability": "Magic",
+        "description": "Various magical powers and supernatural knowledge",
+        "frequency": "common",
+        "evidence_level": "folkloric"
+      },
+      {
+        "ability": "Mountain navigation",
+        "description": "Perfect knowledge of mountain paths and terrain",
+        "frequency": "always",
+        "evidence_level": "folkloric"
+      },
+      {
+        "ability": "Longevity",
+        "description": "Extremely long or immortal lifespan",
+        "frequency": "always",
+        "evidence_level": "folkloric"
+      }
+    ],
+    "behavior": {
+      "activity_period": "year-round",
+      "disposition": "ambivalent",
+      "habitat_preference": [
+        "deep mountains",
+        "remote mountain areas",
+        "caves",
+        "mountain huts"
+      ],
+      "patterns": [
+        "Lives in isolation in mountains",
+        "Encounters travelers on mountain paths",
+        "Sometimes offers shelter and food",
+        "Sometimes devours travelers",
+        "Tests character of those she meets",
+        "Nurturing to the worthy, dangerous to the wicked"
+      ]
+    }
+  },
+
+  "distribution": {
+    "range": {
+      "description": "Throughout mountainous regions of Japan",
+      "continents": ["Asia"],
+      "countries": ["Japan"],
+      "regions": [
+        "Japanese Alps",
+        "Mountain regions across Japan",
+        "Remote mountainous areas"
+      ]
+    }
+  },
+
+  "history": {
+    "origins": {
+      "cultural_roots": "Japanese yokai tradition, mountain folklore, fears of wilderness and isolation",
+      "earliest_accounts": "Medieval oral traditions, formalized in Muromachi and Edo periods",
+      "folklore_connections": "Part of yokai tradition, connected to mountain deity beliefs and maternal archetypes"
+    },
+    "timeline": [
+      {
+        "date": "Medieval period",
+        "event": "Early oral traditions",
+        "significance": "Yama-Uba stories emerge in mountain communities",
+        "source": "Oral folklore"
+      },
+      {
+        "date": "Muromachi period",
+        "event": "Noh play development",
+        "significance": "Yama-Uba becomes subject of Noh theater",
+        "source": "Noh theater traditions"
+      },
+      {
+        "date": "Edo period",
+        "event": "Kabuki and popular culture",
+        "significance": "Yama-Uba featured in kabuki plays and yokai compilations",
+        "source": "Edo period texts and performances"
+      },
+      {
+        "date": "Heian-Edo periods",
+        "event": "Kintaro legend establishment",
+        "significance": "Yama-Uba established as mother of folk hero Kintaro",
+        "source": "Folk tales"
+      },
+      {
+        "date": "Modern era",
+        "event": "Popular culture revival",
+        "significance": "Yama-Uba in anime, manga, and contemporary media",
+        "source": "Modern media"
+      }
+    ],
+    "modern_era": "Yama-Uba remains prominent in Japanese popular culture. Featured in anime, manga, and video games. The term 'Yamanba' was also adopted for a 1990s-2000s fashion subculture. Continues in traditional Noh and kabuki performances."
+  },
+
+  "famous_associations": [
+    {
+      "name": "Kintaro (Golden Boy)",
+      "relationship": "Mother",
+      "description": "In folklore, Yama-Uba is the mother of Kintaro, a legendary folk hero with superhuman strength who befriended animals and later became the samurai Sakata no Kintoki. She raised him in the mountains, giving him his strength and connection to nature.",
+      "significance": "Most famous connection, showing nurturing maternal aspect"
+    }
+  ],
+
+  "variations": [
+    {
+      "type": "Helpful Yama-Uba",
+      "description": "Provides shelter, food, and guidance to lost travelers. May test their character first.",
+      "characteristics": "Maternal, protective, wise"
+    },
+    {
+      "type": "Malevolent Yama-Uba",
+      "description": "Lures and devours travelers. May shape-shift into beautiful woman as trap.",
+      "characteristics": "Cannibalistic, deceptive, dangerous"
+    },
+    {
+      "type": "Two-mouthed Yama-Uba",
+      "description": "Possesses second mouth on top of head that must be constantly fed.",
+      "characteristics": "Insatiably hungry, grotesque, supernatural"
+    }
+  ],
+
+  "symbolism": {
+    "primary_meanings": [
+      "Wild, untamed nature of mountains",
+      "Maternal archetype (both nurturing and devouring mother)",
+      "Isolation and wilderness dangers",
+      "Duality of nature and humanity",
+      "Testing of character and virtue",
+      "Aging and wisdom"
+    ],
+    "spiritual_significance": "Yama-Uba represents the ambiguous relationship between humans and wilderness. She embodies the mountain itself - a place that can shelter or kill, nurture or consume. Her dual nature reflects the complexity of the maternal archetype and nature's indifference to human morality."
+  },
+
+  "cultural": {
+    "folklore": {
+      "traditions": [
+        "Noh theater performances",
+        "Kabuki drama",
+        "Kintaro folk tales",
+        "Mountain travel cautionary tales",
+        "Regional yokai traditions"
+      ],
+      "beliefs": "Yama-Uba represents mountain spirits and the dangers of wilderness. Travelers should show respect in mountains. Character and intentions matter when encountering supernatural beings."
+    },
+    "performing_arts": {
+      "noh": "Featured in Noh play 'Yamamba' where she meets the courtesan Hyakuma Yamanba who performs dances about her",
+      "kabuki": "Various kabuki plays feature Yama-Uba, often emphasizing dramatic transformation scenes",
+      "modern": "Continues to appear in traditional Japanese performing arts"
+    },
+    "popular_culture": {
+      "literature": [
+        "Folk tale collections",
+        "Modern manga and light novels",
+        "Yokai encyclopedias"
+      ],
+      "film_tv": [
+        "Anime appearances (various series)",
+        "GeGeGe no Kitaro",
+        "Period dramas",
+        "Horror films"
+      ],
+      "other": [
+        "Yamanba fashion subculture (1990s-2000s)",
+        "Video games featuring yokai",
+        "Contemporary Japanese art"
+      ]
+    }
+  },
+
+  "cultural_sensitivity": {
+    "note": "Yama-Uba is part of traditional Japanese folklore and performing arts. Represents important cultural concepts about nature, wilderness, and the maternal archetype.",
+    "guidelines": [
+      "Recognize as traditional cultural figure with deep roots",
+      "Understand ambiguous nature is intentional, not contradiction",
+      "Respect connection to Noh and kabuki traditions",
+      "Distinguish between folkloric tradition and modern pop culture adaptations"
+    ]
+  },
+
+  "sources": [
+    {
+      "id": "foster-2015",
+      "type": "book",
+      "title": "The Book of Yokai: Mysterious Creatures of Japanese Folklore",
+      "authors": ["Michael Dylan Foster"],
+      "publication": "University of California Press",
+      "date": "2015",
+      "isbn": "978-0520271029"
+    },
+    {
+      "id": "reider-2010",
+      "type": "book",
+      "title": "Japanese Demon Lore: Oni from Ancient Times to the Present",
+      "authors": ["Noriko T. Reider"],
+      "publication": "Utah State University Press",
+      "date": "2010"
+    },
+    {
+      "id": "komatsu-2017",
+      "type": "book",
+      "title": "An Introduction to Yokai Culture",
+      "authors": ["Kazuhiko Komatsu"],
+      "publication": "Japan Publishing Industry Foundation for Culture",
+      "date": "2017"
+    }
+  ]
+}
